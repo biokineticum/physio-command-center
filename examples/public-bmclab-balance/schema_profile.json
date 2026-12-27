@@ -1,0 +1,32 @@
+{
+  "detected_type": "Custom Sports / Biomechanical Dataset",
+  "rows": 1930,
+  "unique_subjects": 163,
+  "subject_col": "Subject",
+  "group_candidates": [
+    "Vision",
+    "Surface",
+    "AgeGroup",
+    "Gender"
+  ],
+  "numeric_columns": [
+    "Subject",
+    "Age",
+    "Height",
+    "Weight",
+    "BMI",
+    "Falls12m",
+    "FES_T",
+    "Best_T",
+    "COParea",
+    "COPvelo",
+    "COPmfreq"
+  ],
+  "categorical_columns": [
+    "Trial",
+    "Vision",
+    "Surface",
+    "AgeGroup",
+    "Gender"
+  ]
+}
